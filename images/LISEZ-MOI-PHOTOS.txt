@@ -1,0 +1,26 @@
+COMMENT AJOUTER VOS PHOTOS - OUNA'S FOOD
+=========================================
+
+1. Ouvrez le dossier "images".
+2. Mettez vos photos dedans, en les renommant EXACTEMENT comme ci-dessous
+   (en minuscules, au format .jpg).
+3. Une photo absente ? Pas de souci : le site affiche le joli dessin à la place.
+
+Conseils : photos prises de jour, en format paysage, moins de 500 Ko chacune.
+
+Noms à utiliser :
+  accueil.jpg  ->  la grande photo en haut du site
+  classique.jpg  ->  Classique
+  supreme.jpg  ->  Suprême
+  chicken.jpg  ->  Chicken
+  nature.jpg  ->  Nature
+  nutella.jpg  ->  Nutella
+  fruite.jpg  ->  Fruité
+  mixte.jpg  ->  Mixte
+  t-class.jpg  ->  T-Class
+  t-double.jpg  ->  T-Double
+  t-menu.jpg  ->  T-Menu
+  bissap.jpg  ->  Bissap
+  tomi.jpg  ->  Tomi
+  gingembre.jpg  ->  Gingembre
+  jus.jpg  ->  Jus de fruits pressés
